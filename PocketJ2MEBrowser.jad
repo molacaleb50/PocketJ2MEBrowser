@@ -1,0 +1,12 @@
+MIDlet-Name: PocketJ2ME Browser
+MIDlet-Version: 1.0.0
+MIDlet-Vendor: PocketJ2ME
+MIDlet-Icon: /icon.png
+MIDlet-1: PocketJ2ME Browser, /icon.png, com.pocketj2me.browser.BrowserMIDlet
+MIDlet-Jar-URL: PocketJ2MEBrowser.jar
+MIDlet-Jar-Size: 18722
+MIDlet-Permissions: javax.microedition.io.Connector.http, javax.microedition.io.Connector.https
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
+MIDlet-Touch-Support: true
+Nokia-MIDlet-On-Screen-Keypad: no
